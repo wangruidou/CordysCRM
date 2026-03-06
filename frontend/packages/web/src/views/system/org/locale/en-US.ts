@@ -76,4 +76,5 @@ export default {
     'org.setDirectSuperiors': 'Set up direct superiors',
     'org.onboardingDate': 'Onboarding Date',
     'org.Syncing': 'Synchronize organizational structure',
+    'org.deleteDepartmentFailed': 'Failed to delete department, possibly because there are still employees in the department',
 };

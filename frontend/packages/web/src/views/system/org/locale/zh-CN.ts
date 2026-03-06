@@ -73,4 +73,5 @@ export default {
     'org.setDirectSuperiors': '设置直属上级',
     'org.onboardingDate': '入职日期',
     'org.Syncing': '同步组织架构中',
+    'org.deleteDepartmentFailed': '删除部门失败，可能是因为部门下还有员工',
 };
