@@ -361,9 +361,8 @@
             Message.success(t('common.deleteSuccess'));
             initTree(true);
           }
-        } catch (error) {
-          // eslint-disable-next-line no-console
-          console.log(error);
+        } catch (error: any) {
+          Message.error(error?.message || t('common.deleteFailed'));
         }
       },
     });
